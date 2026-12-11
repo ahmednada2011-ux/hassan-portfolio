@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hassan Gamal Eldin Abdel Nour – Infrastructure &amp; MEP Construction Manager</title>
+<meta name="description" content="Mechanical Engineer and MEP Construction Manager with 18 years in HVAC, fire fighting, plumbing and infrastructure works across Saudi Arabia and Egypt. Available immediately.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1626;--navy2:#122a46;--ink:#1d2733;--mut:#5d6b7a;--gold:#d9b25c;--gold2:#b0802a;--bg:#f5f7fa;--card:#fff;--green:#2e9b62}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,22,38,.92);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .logo{color:#fff;font-weight:800;letter-spacing:.04em;text-decoration:none}
+nav .logo span{color:var(--gold)}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{color:#c9d6e3;text-decoration:none;font-size:14px;font-weight:500}
+nav ul a:hover{color:var(--gold)}
+@media(max-width:760px){nav ul{display:none}}
+header.hero{background:radial-gradient(900px 420px at 80% 0%,#1d3d63 0%,transparent 70%),linear-gradient(110deg,#0a1422,#0e2036 50%,#122a46);color:#fff;padding:84px 0 72px;position:relative;overflow:hidden}
+header.hero:after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(140,190,240,.13) 1px,transparent 1.2px);background-size:22px 22px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(46,155,98,.18);border:1px solid rgba(61,220,132,.5);color:#7ff0b0;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.25)}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:18px 0 10px;font-weight:800;letter-spacing:-.02em}
+.hero .role{font-size:clamp(18px,2.2vw,23px);color:var(--gold);font-weight:600}
+.hero p.lead{color:#c3d2e3;margin-top:16px;max-width:600px;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(217,178,92,.35);border-radius:16px;padding:20px}
+.stat b{display:block;font-size:40px;font-weight:800;color:var(--gold);line-height:1}
+.stat span{color:#c9d6e3;font-size:14px}
+section{padding:72px 0}
+section h2{font-size:30px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+section h2:after{content:'';display:block;width:56px;height:4px;background:var(--gold);border-radius:4px;margin-top:10px}
+.sub{color:var(--mut);margin-top:12px;max-width:760px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:32px}
+.card{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(16,40,70,.07);border:1px solid #e7ecf2}
+.card h3{font-size:18px;color:var(--navy);margin:10px 0 6px}
+.card p{color:var(--mut);font-size:14.5px}
+.ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center}
+.ic svg{width:26px;height:26px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.skills span{background:#fff;border:1px solid #dfe6ee;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500;color:var(--navy)}
+.timeline{margin-top:36px;position:relative}
+.timeline:before{content:'';position:absolute;left:21px;top:0;bottom:0;width:3px;background:linear-gradient(var(--gold),#e8d7ae)}
+.job{position:relative;padding-left:64px;margin-bottom:26px}
+.job .dot{position:absolute;left:12px;top:24px;width:21px;height:21px;border-radius:50%;background:#fff;border:4px solid var(--gold)}
+.job.now .dot{background:var(--gold)}
+.job .card{display:grid;grid-template-columns:1fr auto;gap:16px}
+.job .logo{width:110px;height:56px;object-fit:contain}
+.job .meta{color:var(--gold2);font-weight:600;font-size:14px}
+.job .place{color:var(--mut);font-size:14px}
+.job ul{margin:12px 0 0 18px;color:#3a4756;font-size:14.5px}
+.job li{margin-bottom:4px}
+.job .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.job .tags span{background:#f0f4f8;color:var(--navy);font-size:12.5px;padding:4px 10px;border-radius:999px;font-weight:500}
+@media(max-width:640px){.job .card{grid-template-columns:1fr}.job .logo{order:-1}}
+.dark{background:linear-gradient(110deg,#0a1422,#122a46);color:#fff}
+.dark h2{color:#fff}
+.dark .sub{color:#b8c8da}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:30px}
+.proj div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px}
+.proj b{color:var(--gold);display:block;font-size:16px}
+.proj span{color:#c9d6e3;font-size:14px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.certs figure{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e7ecf2;box-shadow:0 4px 18px rgba(16,40,70,.07);cursor:zoom-in}
+.certs img{width:100%;height:220px;object-fit:cover;object-position:top;display:block}
+.certs figcaption{padding:14px 16px;font-size:14px;color:var(--mut)}
+.certs figcaption b{display:block;color:var(--navy);font-size:15px}
+.lb{position:fixed;inset:0;background:rgba(5,12,22,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:24px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:8px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.contact{text-align:center}
+.contact h2:after{margin:10px auto 0}
+.contact .btns{justify-content:center}
+footer{background:var(--navy);color:#8fa7c2;text-align:center;padding:22px;font-size:13px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">HASSAN <span>ABDEL NOUR</span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="pill"><i></i>Available to join immediately</span>
+  <h1>Hassan Gamal Eldin<br>Abdel Nour</h1>
+  <div class="role">Infrastructure &amp; MEP Construction Manager · Mechanical Engineer</div>
+  <p class="lead">18 years delivering HVAC, fire fighting, plumbing and infrastructure works in Saudi Arabia and Egypt – on the contractor, consultant and owner's side.</p>
+  <div class="btns">
+   <a class="btn gold" href="assets/Hassan_Abdel_Nour_CV.pdf" download>⬇ Download CV</a>
+   <a class="btn ghost" href="mailto:Hassaneali924@yahoo.com">✉ Email me</a>
+   <a class="btn ghost" href="https://www.linkedin.com/in/hassan-gamal-eldin-abdel-nour-038448a8" target="_blank" rel="noopener">in LinkedIn</a>
+  </div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>18</b><span>Years of experience</span></div>
+  <div class="stat"><b>6</b><span>Companies in KSA &amp; Egypt</span></div>
+  <div class="stat"><b>1.5M</b><span>Safe man-hours without LTI (MODON Jeddah 3)</span></div>
+  <div class="stat"><b>3</b><span>Sides: contractor, consultant, owner</span></div>
+ </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+ <h2>About</h2>
+ <p class="sub">Mechanical Engineer and MEP Construction Manager with 18 years of experience in HVAC, fire fighting, plumbing and infrastructure works across Saudi Arabia (Riyadh, Dammam, Jeddah) and Egypt. Having worked on the contractor, consultant and owner's representative sides, I manage projects from submittal review and site supervision through testing, commissioning and handover. Most recently Infrastructure Manager at Al Rawaf Contracting on the Third Industrial City in Jeddah (MODON). B.Sc. Mechanical Engineering, Al-Azhar University · PMP preparation course.</p>
+</div></section>
+
+<section id="expertise" style="padding-top:0"><div class="wrap">
+ <h2>Expertise</h2>
+ <div class="grid3">
+  <div class="card"><div class="ic" style="background:#e3f1ff"><svg viewBox="0 0 32 32" fill="none" stroke="#0b5cad" stroke-width="2.4" stroke-linecap="round"><circle cx="16" cy="16" r="3"/><path d="M16 13c0-6 2.5-9 6-9 2.5 0 3.5 2.5 1 5-2 2-4 3-7 4M19 16c6 0 9 2.5 9 6 0 2.5-2.5 3.5-5 1-2-2-3-4-4-7M16 19c0 6-2.5 9-6 9-2.5 0-3.5-2.5-1-5 2-2 4-3 7-4M13 16c-6 0-9-2.5-9-6 0-2.5 2.5-3.5 5-1 2 2 3 4 4 7"/></svg></div><h3>HVAC</h3><p>Design to international codes and the Saudi Building Code (HAP, Elite), installation, VRF and fresh-air systems.</p></div>
+  <div class="card"><div class="ic" style="background:#ffe8e3"><svg viewBox="0 0 32 32" fill="none" stroke="#e0452b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3c3 6 9 9 9 17a9 9 0 0 1-18 0c0-5 3-7 4-10 1.5 4 3 5 5 5 0-5-3-8 0-12z"/></svg></div><h3>Fire Fighting</h3><p>Fire protection systems, fire water networks and tanks, inspection and commissioning.</p></div>
+  <div class="card"><div class="ic" style="background:#e0f7f4"><svg viewBox="0 0 32 32" fill="none" stroke="#0f9a85" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v6h7a5 5 0 0 1 5 5v2"/><path d="M4 15h7"/><path d="M28 26c0 2-1.3 3-2.5 3S23 28 23 26s2.5-5 2.5-5 2.5 3 2.5 5z"/></svg></div><h3>Plumbing &amp; Medical Gas</h3><p>Water supply and drainage, sewage pipe replacement, medical air and gas networks in hospitals.</p></div>
+  <div class="card"><div class="ic" style="background:#fff3d6"><svg viewBox="0 0 32 32" fill="none" stroke="#d08a00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 27h26M6 27V13l6-4v18M12 27V5l8 5v17M20 27V15h7v12"/></svg></div><h3>Infrastructure &amp; Utilities</h3><p>Water, sewage, storm drainage and irrigation networks; STP and RO plants; industrial city infrastructure.</p></div>
+  <div class="card"><div class="ic" style="background:#ece8ff"><svg viewBox="0 0 32 32" fill="none" stroke="#5b47d6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="22" height="20" rx="3"/><path d="M10 12h12M10 17h12M10 22h7"/></svg></div><h3>Technical Office</h3><p>Shop drawings, material submittals, BOQs, variation and change orders, subcontractor review.</p></div>
+  <div class="card"><div class="ic" style="background:#e6f6ec"><svg viewBox="0 0 32 32" fill="none" stroke="#2e9b62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17l6 6 14-14"/></svg></div><h3>Site, QA/QC &amp; Handover</h3><p>Site supervision, quality and HSE compliance, testing, commissioning and handover to the client.</p></div>
+ </div>
+ <div class="skills">
+  <span>Construction Management</span><span>Project Management</span><span>Site Supervision</span><span>Project Commissioning</span><span>Shop Drawings</span><span>Bill of Quantities</span><span>Tender Management</span><span>Design Review</span><span>Change Orders</span><span>Risk Management</span><span>Stakeholder Management</span><span>Quality Control</span><span>Team Leadership</span><span>AutoCAD</span><span>HAP &amp; Elite</span><span>Microsoft Office 365</span>
+ </div>
+</div></section>
+
+<section id="experience" style="background:#eef2f6"><div class="wrap">
+ <h2>Experience</h2>
+ <div class="timeline">
+  <div class="job now"><div class="dot"></div><div class="card"><div>
+   <h3>Infrastructure Manager</h3><div class="meta">Al Rawaf Contracting · May 2025 – Dec 2026</div><div class="place">Jeddah, Saudi Arabia · Third Industrial City (MODON – Jeddah 3, Phase 2)</div>
+   <ul><li>Managed infrastructure and utility works for the project.</li><li>Oversaw water, sewage, storm drainage, fire fighting and irrigation networks with subcontractors.</li><li>Coordinated with the consultant (EGIS) and MODON on submittals, inspections and approvals.</li><li>Planned resources, tracked progress against the schedule and reported to project management.</li><li>Ensured works complied with project specifications, quality requirements and HSE standards on site.</li><li>Supervised testing, commissioning and handover of completed networks to the client.</li><li><b>Certificate of Appreciation</b> for 1,500,000 safe man-hours without LTI.</li></ul>
+   <div class="tags"><span>Infrastructure</span><span>Construction Management</span><span>Project Management</span><span>Site Supervision</span><span>Quality Control</span></div>
+  </div><img class="logo" src="assets/alrawaf.jpg" alt="Al Rawaf Contracting"></div></div>
+
+  <div class="job"><div class="dot"></div><div class="card"><div>
+   <h3>Senior Consultant Mechanical Engineer (Technical Support)</h3><div class="meta">King Fahad Medical City (KFMC) · May 2024 – May 2025</div><div class="place">Riyadh, Saudi Arabia · Riyadh Second Health Cluster – Supervision Department</div>
+   <ul><li>Reviewed material submittals and shop drawings for the replacement of sewage pipes within KFMC hospitals.</li><li>Reviewed and prepared BOQs for multiple design projects, especially mechanical works.</li><li>Developed project scopes, plans and resource allocation, tracked in weekly meetings.</li><li>Handover and supervision: Medical Air Station replacement, medical gas network and ventilation upgrades, fresh-air VRF unit, Life Support civil works, RMU renovation at the Women's Specialized Hospital.</li><li>Owner's team member for utility areas (STP, RO, fire fighting and water plants).</li><li><b>Certificate of Appreciation</b> from the Director of Project Administration, Eng. Fahd Al Ajlan (2024).</li></ul>
+   <div class="tags"><span>Shop Drawings</span><span>Bill of Quantities</span><span>Medical Gas</span><span>Construction Supervision</span><span>AutoCAD</span></div>
+  </div><img class="logo" src="assets/kfmc.jpg" alt="Riyadh Second Health Cluster"></div></div>
+
+  <div class="job"><div class="dot"></div><div class="card"><div>
+   <h3>MEP Construction Manager</h3><div class="meta">Rowad Modern Engineering · Mar 2020 – Feb 2024</div><div class="place">Cairo, Egypt</div>
+   <ul><li>Coordinated internal resources and third-party vendors for the flawless execution of MEP projects.</li><li>Delivered MEP projects on time, within scope and within budget.</li><li>Managed changes to scope, schedule and cost, and measured project performance.</li><li>Handover, testing and commissioning: Hyper One (Solimaniya City), ZED Towers – 8 towers (Sheikh Zayed City), renovation of Mohamed Ali Palace.</li></ul>
+   <div class="tags"><span>MEP Construction</span><span>HVAC Controls</span><span>Fire Protection</span><span>Project Commissioning</span><span>Leadership</span></div>
+  </div><img class="logo" src="assets/rowad.jpg" alt="Rowad Modern Engineering"></div></div>
+
+  <div class="job"><div class="dot"></div><div class="card"><div>
+   <h3>Senior Consultant Mechanical Engineer</h3><div class="meta">Shaker Consultancy Group · Mar 2016 – Mar 2020</div><div class="place">Cairo, Egypt</div>
+   <ul><li>Supervised tendering procedures and prepared proposals.</li><li>Supervised contractors on site and advised on mechanical engineering issues.</li><li>Reviewed and approved project drawings and reports; used CAD packages for design.</li><li>Handover, testing and commissioning: villas at Palm Hills, two commercial malls in Sheikh Zayed City.</li></ul>
+   <div class="tags"><span>Tender Management</span><span>Design Review</span><span>Construction Supervision</span><span>AutoCAD</span></div>
+  </div><img class="logo" src="assets/shaker.jpg" alt="Shaker Consultancy Group"></div></div>
+
+  <div class="job"><div class="dot"></div><div class="card"><div>
+   <h3>Senior Site Mechanical Engineer (Main Contractor)</h3><div class="meta">Al Qussie International Company · Apr 2012 – Feb 2016</div><div class="place">Dammam, Saudi Arabia</div>
+   <ul><li>Reviewed and coordinated design submittals, shop drawings, material submittals, design conflicts and variation orders.</li><li>Managed construction of HVAC, fire fighting, plumbing and infrastructure works with subcontractors, and followed consultant inspections with the QC team.</li><li>Led a team of young engineers and managed the technical office team.</li><li>Handover, testing and commissioning: Dammam Higher Institute for Girls.</li></ul>
+   <div class="tags"><span>HVAC</span><span>Plumbing</span><span>Fire Protection</span><span>Change Orders</span><span>Team Leadership</span></div>
+  </div><img class="logo" src="assets/qussie.png" alt="Al Qussie International"></div></div>
+
+  <div class="job"><div class="dot"></div><div class="card"><div>
+   <h3>Owner Representative Mechanical Engineer</h3><div class="meta">Amer Group · Aug 2008 – Mar 2012</div><div class="place">North Coast, Egypt</div>
+   <ul><li>Coordinated internal and external parties for flawless project execution.</li><li>Measured project performance and performed risk analysis to reduce project risks.</li><li>Handover, testing and commissioning of Gulf Porto Marina, including lakes, swimming pools, STP and RO plants, fire tanks and domestic water tanks.</li></ul>
+   <div class="tags"><span>Stakeholder Management</span><span>Risk Management</span><span>Project Commissioning</span><span>Water Treatment</span></div>
+  </div><img class="logo" src="assets/amer.jpg" alt="Amer Group"></div></div>
+ </div>
+</div></section>
+
+<section id="projects" class="dark"><div class="wrap">
+ <h2>Selected Projects</h2>
+ <p class="sub">Initial handover, testing and commissioning across healthcare, commercial, residential, hospitality and industrial infrastructure.</p>
+ <div class="proj">
+  <div><b>Third Industrial City, Jeddah</b><span>MODON · Infrastructure Development, Phase 2 · 1.5M safe man-hours</span></div>
+  <div><b>King Fahad Medical City</b><span>Medical air station, medical gas, ventilation, VRF, RMU renovation</span></div>
+  <div><b>ZED Towers – 8 Towers</b><span>Sheikh Zayed City · MEP construction and commissioning</span></div>
+  <div><b>Hyper One, Solimaniya City</b><span>MEP handover and commissioning</span></div>
+  <div><b>Mohamed Ali Palace</b><span>Renovation · MEP works</span></div>
+  <div><b>Palm Hills Villas &amp; Two Commercial Malls</b><span>Consultant supervision · Sheikh Zayed City</span></div>
+  <div><b>Dammam Higher Institute for Girls</b><span>Main contractor · Dammam</span></div>
+  <div><b>Gulf Porto Marina</b><span>North Coast · lakes, pools, STP, RO, fire and water tanks</span></div>
+ </div>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+ <h2>Certificates &amp; Recognition</h2>
+ <div class="certs">
+  <figure><img src="assets/alrawaf_modon_appreciation.jpg" alt="Certificate of Appreciation – Al Rawaf, MODON and EGIS"><figcaption><b>Certificate of Appreciation – Al Rawaf, MODON &amp; EGIS</b>1,500,000 safe man-hours without LTI · Jeddah 3rd Industrial City</figcaption></figure>
+  <figure><img src="assets/kfmc_appreciation.jpg" alt="Certificate of Appreciation – King Fahad Medical City"><figcaption><b>Certificate of Appreciation – King Fahad Medical City</b>Project Administration · 2024</figcaption></figure>
+  <figure><img src="assets/kfmc_clearance.jpg" alt="Clearance Letter – King Fahad Medical City"><figcaption><b>Clearance Letter – King Fahad Medical City</b>Project Administration</figcaption></figure>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2>Education &amp; Languages</h2>
+ <div class="edu">
+  <div class="card"><h3>B.Sc. Mechanical Engineering</h3><p>Al-Azhar University, Faculty of Engineering, Cairo · 2008<br>Grade: Good · Graduation project: Central Air Conditioning System Design (Excellent)</p></div>
+  <div class="card"><h3>Training</h3><p>PMP Preparation Course · Leadership · HVAC · Fire Fighting · Plumbing</p></div>
+  <div class="card"><h3>Languages</h3><p>Arabic – Native<br>English – Professional working</p></div>
+ </div>
+</div></section>
+
+<section id="contact" class="dark contact"><div class="wrap">
+ <h2>Let's work together</h2>
+ <p class="sub" style="margin:14px auto 0">Available to join immediately for senior MEP and infrastructure roles in Saudi Arabia.</p>
+ <div class="btns">
+  <a class="btn gold" href="mailto:Hassaneali924@yahoo.com">✉ Hassaneali924@yahoo.com</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/hassan-gamal-eldin-abdel-nour-038448a8" target="_blank" rel="noopener">in LinkedIn profile</a>
+  <a class="btn ghost" href="assets/Hassan_Abdel_Nour_CV.pdf" download>⬇ Download CV</a>
+ </div>
+</div></section>
+
+<footer>© 2026 Hassan Gamal Eldin Abdel Nour · Riyadh, Saudi Arabia</footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.certs img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+</script>
+</body>
+</html>
